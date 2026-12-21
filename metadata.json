@@ -1,0 +1,6 @@
+{
+  "name": "Aiko",
+  "description": "Fully offline AI anime companion optimized for Unisoc T760 with quantized intent engine, voice conversation, real-time facial expressions, singing synthesis, and beat-synced procedural dancing.",
+  "requestFramePermissions": ["RECORD_AUDIO"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

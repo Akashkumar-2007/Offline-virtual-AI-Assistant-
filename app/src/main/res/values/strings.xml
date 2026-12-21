@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Aiko</string>
+    <string name="mode_offline_badge">OFFLINE</string>
+    <string name="tab_stage">Stage</string>
+    <string name="tab_models">Models</string>
+    <string name="tab_songs">Songs</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_perf">T760 Tune</string>
+    <string name="hint_say_something">Talk to Aiko offline…</string>
+    <string name="action_speak">Voice input</string>
+    <string name="action_stop_listening">Stop listening</string>
+    <string name="action_send">Send message</string>
+    <string name="action_mute_tts">Mute voice</string>
+    <string name="action_unmute_tts">Enable voice</string>
+    <string name="action_play_song">Play song</string>
+    <string name="action_stop_song">Stop song</string>
+    <string name="action_toggle_battery">Battery saver</string>
+    <string name="action_clear_chat">Clear memory</string>
+    <string name="action_settings">Hardware tuning</string>
+    <string name="action_dismiss">Dismiss notice</string>
+    <string name="action_reset_3d_view">Reset 3D camera</string>
+    <string name="action_toggle_outline">Toggle toon outline</string>
+    <string name="action_toggle_walk">Toggle auto-walk</string>
+    <string name="mic_permission_needed">Microphone permission enables offline voice conversation. You can also type anytime.</string>
+    <string name="grant_mic">Enable Mic</string>
+    <string name="tts_ready">Voice ready</string>
+    <string name="tts_fallback">Silent subtitles</string>
+    <string name="avatar_cd">Aiko animated anime companion</string>
+</resources>
